@@ -1,0 +1,34 @@
+from ursina import *
+app=Ursina()
+sphere=Entity(
+    model='sphere',
+    color=color.blue,
+    position=(0,0,0),
+    scale=(2,2,2)
+)
+cube=Entity(
+    model='cube',
+    color=color.turquoise,
+    position=(0,4,0),
+    scale=(2,2,2)
+)
+circle=Entity(
+    model='circle',
+    color=color.red,
+    position=(-4,0,0),
+    scale=(2,2,2)
+)
+quad=Entity(
+    model='quad',
+    color=color.green,
+    position=(4,0,0),
+    scale=(2,2,2)
+)
+plane=Entity(
+    model='plane',
+    color=color.yellow,
+    position=(0,-4,0),
+    scale=(2,2,2)
+)
+EditorCamera()
+app.run()
